@@ -1,6 +1,6 @@
 # مبانی تکنولوژی آموزشی — درسنامه جامع و تمرین
 
-[فهرست اصلی](../../README.md) · [سؤال‌ها](questions.md) · [پاسخ تشریحی](answers.md) · [درسنامه](lesson.md) · [کتاب‌ها و منابع](books.md)
+[خانه](../../README.md) · [کتابچه PDF](study-guide-1406.pdf) · [سؤالات](questions.md) · [پاسخ تشریحی](answers.md) · [منابع](books.md)
 
 **کتابچه اصلی ۱۴۰۶:** [PDF مطالعه ۵۹ صفحه](study-guide-1406.pdf) · [نسخه Markdown قابل ویرایش](study-guide-1406.md).
 

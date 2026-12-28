@@ -1,6 +1,6 @@
 # مبانی آموزش پزشکی — کتاب‌ها و منابع اصلی مطالعه
 
-[فهرست اصلی](../../README.md) · [سؤال‌ها](questions.md) · [پاسخ تشریحی](answers.md) · [درسنامه](lesson.md) · [کتاب‌ها و منابع](books.md) · [نقشه سؤال به صفحه](question-map.md)
+[خانه](../../README.md) · [کتابچه PDF](study-guide-1406.pdf) · [سؤالات](questions.md) · [پاسخ تشریحی](answers.md) · [درسنامه تکمیلی](lesson.md) · [نقشه سؤال به صفحه](question-map.md)
 
 > فهرست کتابی زیر از [آخرین فهرست رسمی قابل تأیید، برای آزمون ۱۴۰۵](<https://sanapezeshki.com/download-manabe/manabe-arshad/manabe-arshad-1405.pdf#page=54>) منتقل شده است. فهرست اختصاصی ۱۴۰۶ هنوز تأیید نشده؛ ضرایب طبق [دفترچه ثبت‌نام ۱۴۰۶](<https://mastertest.ir/wp-content/uploads/Daftarche-Sabtenam-Arshad-MasterTest-1406.pdf#page=79>) است. [فهرست جامع](../../resources/1406.md).
 
