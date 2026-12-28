@@ -6,19 +6,19 @@
 
 | درس | ضریب | منابع اصلی | درسنامه و تمرین | سوالات | پاسخ تشریحی |
 | --- | ---: | --- | --- | --- | --- |
-| [مبانی آموزش پزشکی](subjects/01-fundamentals/) | ۶ | [کتاب‌ها](subjects/01-fundamentals/books.md) | [کتابچه PDF، ۷۱ صفحه](subjects/01-fundamentals/study-guide-1406.pdf) · [درسنامه](subjects/01-fundamentals/lesson.md) | [۱۴۴ سؤال](subjects/01-fundamentals/questions.md) | [پاسخ‌ها](subjects/01-fundamentals/answers.md) |
-| [مدیریت آموزشی و روش تحقیق](subjects/02-research-management/) | ۳ | [کتاب‌ها](subjects/02-research-management/books.md) | [کتابچه PDF، ۶۰ صفحه](subjects/02-research-management/study-guide-1406.pdf) · [درسنامه](subjects/02-research-management/lesson.md) | [۱۷۸ سؤال](subjects/02-research-management/questions.md) | [پاسخ‌ها](subjects/02-research-management/answers.md) |
-| [مبانی تکنولوژی آموزشی](subjects/03-educational-technology/) | ۲ | [کتاب‌ها](subjects/03-educational-technology/books.md) | [کتابچه PDF، ۶۰ صفحه](subjects/03-educational-technology/study-guide-1406.pdf) · [درسنامه](subjects/03-educational-technology/lesson.md) | [۱۳۴ سؤال](subjects/03-educational-technology/questions.md) | [پاسخ‌ها](subjects/03-educational-technology/answers.md) |
+| [مبانی آموزش پزشکی](subjects/01-fundamentals/) | ۶ | [کتاب‌ها](subjects/01-fundamentals/books.md) | [کتابچه PDF، ۷۰ صفحه](subjects/01-fundamentals/study-guide-1406.pdf) · [درسنامه](subjects/01-fundamentals/lesson.md) | [۱۴۴ سؤال](subjects/01-fundamentals/questions.md) | [پاسخ‌ها](subjects/01-fundamentals/answers.md) |
+| [مدیریت آموزشی و روش تحقیق](subjects/02-research-management/) | ۳ | [کتاب‌ها](subjects/02-research-management/books.md) | [کتابچه PDF، ۵۹ صفحه](subjects/02-research-management/study-guide-1406.pdf) · [درسنامه](subjects/02-research-management/lesson.md) | [۱۷۸ سؤال](subjects/02-research-management/questions.md) | [پاسخ‌ها](subjects/02-research-management/answers.md) |
+| [مبانی تکنولوژی آموزشی](subjects/03-educational-technology/) | ۲ | [کتاب‌ها](subjects/03-educational-technology/books.md) | [کتابچه PDF، ۵۹ صفحه](subjects/03-educational-technology/study-guide-1406.pdf) · [درسنامه](subjects/03-educational-technology/lesson.md) | [۱۳۴ سؤال](subjects/03-educational-technology/questions.md) | [پاسخ‌ها](subjects/03-educational-technology/answers.md) |
 | [زبان عمومی انگلیسی](subjects/04-english/) | ۳ | [کتاب‌ها](subjects/04-english/books.md) | [کتابچه PDF، ۲۶ صفحه](subjects/04-english/study-guide-1406.pdf) · [درسنامه](subjects/04-english/lesson.md) | [۱۶۰ سؤال](subjects/04-english/questions.md) | [پاسخ‌ها](subjects/04-english/answers.md) |
 
 ## کتابچه‌های اصلی آمادگی ۱۴۰۶
 
-- **مبانی آموزش پزشکی، نسخه ۲.۰:** [PDF مطالعه (۷۱ صفحه)](subjects/01-fundamentals/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/01-fundamentals/study-guide-1406.md). پنج فصل، ۹ شکل آموزشی، ۴۰ تمرین تألیفی با پاسخ و [نقشه مراجعه ۱۴۴ سؤال به صفحه کتابچه](subjects/01-fundamentals/question-map.md). این نسخه بر پایه منابع رسمی ۱۴۰۵ و منابع علمی مکمل است؛ پس از تأیید منابع ۱۴۰۶ بازبینی می‌شود.
-- **مدیریت آموزشی و روش تحقیق، نسخه ۱.۰:** [PDF مطالعه (۶۰ صفحه)](subjects/02-research-management/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/02-research-management/study-guide-1406.md). شش فصل، ۳۶ تمرین تألیفی و مسیر مراجعه به ۱۷۸ سؤال بانک؛ مثال‌های آماری، طرح پژوهش، روش کیفی و مدل‌های مدیریت.
-- **مبانی تکنولوژی آموزشی، نسخه ۱.۰:** [PDF مطالعه (۶۰ صفحه)](subjects/03-educational-technology/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/03-educational-technology/study-guide-1406.md). شش فصل با ۳۶ تمرین تحلیلی و مسیر مراجعه به ۱۳۴ سؤال بانک؛ مدل‌های ادغام، طراحی، یادگیری چندرسانه‌ای و ارزشیابی.
-- **زبان عمومی انگلیسی، نسخه ۱.۰:** [PDF مطالعه (۲۶ صفحه)](subjects/04-english/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/04-english/study-guide-1406.md). واژه‌های هدف ۸۰ جایگاه واژگان سنوات، روش درک مطلب، ۲۰ تست واژگان و چهار متن با ۲۰ تست و پاسخ تشریحی؛ تمرین‌های جدید تألیفی‌اند.
+- **مبانی آموزش پزشکی، نسخه ۳.۰:** [PDF مطالعه (۷۰ صفحه)](subjects/01-fundamentals/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/01-fundamentals/study-guide-1406.md). پنج فصل، ۹ شکل آموزشی، ۴۰ تمرین تألیفی با پاسخ و [نقشه مراجعه ۱۴۴ سؤال به صفحه کتابچه](subjects/01-fundamentals/question-map.md). این نسخه بر پایه منابع رسمی ۱۴۰۵ و منابع علمی مکمل است؛ پس از تأیید منابع ۱۴۰۶ بازبینی می‌شود.
+- **مدیریت آموزشی و روش تحقیق، نسخه ۲.۰:** [PDF مطالعه (۵۹ صفحه)](subjects/02-research-management/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/02-research-management/study-guide-1406.md). شش فصل، ۳۶ تمرین تألیفی و مسیر مراجعه به ۱۷۸ سؤال بانک؛ مثال‌های آماری، طرح پژوهش، روش کیفی و مدل‌های مدیریت.
+- **مبانی تکنولوژی آموزشی، نسخه ۲.۰:** [PDF مطالعه (۵۹ صفحه)](subjects/03-educational-technology/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/03-educational-technology/study-guide-1406.md). شش فصل با ۳۶ تمرین تحلیلی و مسیر مراجعه به ۱۳۴ سؤال بانک؛ مدل‌های ادغام، طراحی، یادگیری چندرسانه‌ای و ارزشیابی.
+- **زبان عمومی انگلیسی، نسخه ۲.۰:** [PDF مطالعه (۲۶ صفحه)](subjects/04-english/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/04-english/study-guide-1406.md). ۸۰ جایگاه واژگان سنوات با یادآورهای تصویری اختصاصی (۷۶ واژه یکتا)، ۱۲ خانواده واژه تصویری تکمیلی، درک مطلب، ۲۰ تست واژگان و چهار متن با ۲۰ تست و پاسخ تشریحی؛ تمرین‌های جدید تألیفی‌اند.
 
-**مجموع چهار کتابچه: ۲۱۷ صفحه و ۱۵۲ تمرین تألیفی با پاسخ.**
+**مجموع چهار کتابچه: ۲۱۴ صفحه و ۱۵۲ تمرین تألیفی با پاسخ.**
 
 ## روش مطالعه
 

@@ -1,20 +1,22 @@
 # زبان عمومی انگلیسی
-<!-- META cover | نسخه ۱.۰ -->
+<!-- META cover | نسخه ۲.۰ -->
 <a name="p1"></a>
 
-درسنامه فشرده آمادگی کنکور ۱۴۰۶
+آمادگی آزمون کارشناسی ارشد وزارت بهداشت ۱۴۰۶
 
-واژگانِ هدف آزمون‌های اخیر • مهارت خواندن • ۴۰ تست تألیفی با پاسخ تشریحی
+**واژگان تصویری، مهارت خواندن و تمرین تشریحی**
 
-ضریب ۳ | آزمون کارشناسی ارشد آموزش پزشکی وزارت بهداشت
+ضریب ۳  •  ۸۰ جایگاه واژه  •  ۴۰ تمرین تألیفی
+
+نسخه ۲٫۰
 
 <!-- PAGE -->
 
-# نقشه مطالعه و مسیر آزمون
-<!-- META intro | راهنمای استفاده -->
+# فهرست مطالب
+<!-- META intro | موضوع و صفحه -->
 <a name="p2"></a>
 
-این کتابچه مکمل تمرین روزانه است؛ نه فهرست رسمی واژگان و نه تضمین پوشش آزمون آینده. داده مبنا: ۱۶۰ سؤال زبان چهار نوبت در آرشیو پروژه.
+**مبنای محتوا:** ۱۶۰ سؤال زبان چهار دوره؛ ۸۰ جایگاه واژه (۷۶ واژه یکتا) با معنی، هم‌نشینی و تصویر اختصاصی؛ ۱۲ خانواده واژه تکمیلی.
 
 | نوبت | واژگان | درک مطلب |
 |---|---|---|
@@ -23,7 +25,7 @@
 | ۱۴۰۳ | ۱۲۱ تا ۱۴۰ | ۱۴۱ تا ۱۶۰ |
 | ۱۴۰۰ | ۱۴۱ تا ۱۶۰ | ۱۲۱ تا ۱۴۰ |
 
-در این چهار نوبت، سهم هر بخش برابر بوده است: ۸۰ سؤال واژگان و ۸۰ سؤال درک مطلب. کلید زبان ۱۴۰۵ رسمی است؛ کلید سه نوبت دیگر حل پیشنهادی است. دفترچه‌های ۱۴۰۱ و ۱۴۰۲ در بانک فعلی برای تحلیل متن در دسترس نیستند.
+کلید زبان ۱۴۰۵ رسمی؛ سه دوره دیگر پیشنهادی. دفترچه‌های ۱۴۰۱ و ۱۴۰۲ بررسی نشده‌اند. جدول واژگان، فهرست رسمی ۱۴۰۶ نیست.
 
 | مسیر | صفحه |
 |---|---|
@@ -33,13 +35,11 @@
 | [راهبرد و نمونه تحلیل درک مطلب](#p14) | ۱۴ تا ۱۵ |
 | [۲۰ تست واژگان و پاسخ](#p16) | ۱۶ تا ۱۹ |
 | [۴ متن، ۲۰ تست و پاسخ](#p20) | ۲۰ تا ۲۵ |
-| [مراجع و مسیر ادامه](#p26) | ۲۶ |
-
-**تمرین پیشنهادی:** هر روز ۱۵ تا ۲۵ دقیقه: ۵ واژه با بازیابی فعال، ۳ تا ۵ دقیقه مرور خطاها و یک بند متن. هر هفته یک مجموعه آزمونی بدون مشاهده کلید حل کنید. واژه جدید را در روزهای ۱، ۳، ۷ و ۱۴ دوباره از حافظه بازیابی کنید.
+| [منابع](#p26) | ۲۶ |
 
 <!-- PAGE -->
 
-# روش حل واژگان؛ معنا، نقش، ترکیب
+# نقش دستوری، معنا و هم‌نشینی
 <!-- META skills | فصل ۱: روش حل واژگان -->
 <a name="p3"></a>
 
@@ -73,24 +73,22 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۵ · سؤال‌های ۱۲۱ تا ۱۳۰ -->
 <a name="p4"></a>
 
-از واژه‌های صحیح یا هدف در پاسخنامه ۱۴۰۵ استخراج شده‌اند. کاربردهای انگلیسی زیر تألیفی‌اند و متن آزمون نیستند. شماره کنار واژه، شماره دفترچه است.
+شماره‌ها مطابق دفترچه‌اند؛ مثال‌ها تألیفی و تصویرها یادآور معنای واژه‌اند.
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 121. diminish (v.) | کاهش دادن، کم شدن | diminish uncertainty |
-| 122. association (n.) | ارتباط، همبستگی | an association between two factors |
-| 123. conclusive (adj.) | قاطع، تعیین‌کننده | conclusive evidence |
-| 124. minimize (v.) | به حداقل رساندن | minimize errors |
-| 125. informed (adj.) | آگاهانه، مطلع | make an informed decision |
-| 126. impair (v.) | مختل کردن، تضعیف | impair concentration |
-| 127. mitigate (v.) | کاهش شدت یا اثر نامطلوب | mitigate the impact of a delay |
-| 128. susceptible (adj.) | مستعد، آسیب‌پذیر | susceptible to error |
-| 129. contribute to (v.) | سهم داشتن در، کمک به | contribute to improvements |
-| 130. preventive (adj.) | پیشگیرانه | preventive measures |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![diminish](figures/diminish.png) | 121. diminish (v.) | کاهش دادن، کم شدن | diminish uncertainty |
+| ![association](figures/association.png) | 122. association (n.) | ارتباط، همبستگی | an association between two factors |
+| ![conclusive](figures/conclusive.png) | 123. conclusive (adj.) | قاطع، تعیین‌کننده | conclusive evidence |
+| ![minimize](figures/minimize.png) | 124. minimize (v.) | به حداقل رساندن | minimize errors |
+| ![informed](figures/informed.png) | 125. informed (adj.) | آگاهانه، مطلع | make an informed decision |
+| ![impair](figures/impair.png) | 126. impair (v.) | مختل کردن، تضعیف | impair concentration |
+| ![mitigate](figures/mitigate.png) | 127. mitigate (v.) | کاهش شدت یا اثر نامطلوب | mitigate the impact of a delay |
+| ![susceptible](figures/susceptible.png) | 128. susceptible (adj.) | مستعد، آسیب‌پذیر | susceptible to error |
+| ![contribute to](figures/contribute-to.png) | 129. contribute to (v.) | سهم داشتن در، کمک به | contribute to improvements |
+| ![preventive](figures/preventive.png) | 130. preventive (adj.) | پیشگیرانه | preventive measures |
 
 **تمایز:** diminish بیشتر بر کم‌شدن یا کم‌کردن تأکید دارد؛ minimize یعنی تا حد ممکن کم کردن؛ mitigate یعنی کاستن از شدت یا اثر نامطلوب. association وجود رابطه را می‌رساند، نه لزوماً رابطه علّی.
-
-مرور: بدون نگاه کردن به ستون اول، معادل انگلیسی هر معنی را بگویید؛ سپس ترکیب را با یک اسم دیگر بسازید.
 
 <!-- PAGE -->
 
@@ -98,22 +96,20 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۵ · سؤال‌های ۱۳۱ تا ۱۴۰ -->
 <a name="p5"></a>
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 131. dubious (adj.) | مشکوک، قابل تردید | a dubious claim |
-| 132. allocate (v.) | تخصیص دادن | allocate time to a task |
-| 133. adverse (adj.) | نامطلوب، زیان‌بار | adverse consequences |
-| 134. alleviate (v.) | تسکین دادن، تخفیف دادن | alleviate a burden |
-| 135. deleterious (adj.) | زیان‌آور | a deleterious effect |
-| 136. overstate (v.) | بزرگ‌نمایی، اغراق | overstate the benefits |
-| 137. recur (v.) | دوباره رخ دادن، عود کردن | the problem may recur |
-| 138. compensate for (v.) | جبران کردن | compensate for a shortage |
-| 139. recruit (v.) | جذب، استخدام کردن | recruit new volunteers |
-| 140. trace (v.) | ردیابی کردن، یافتن منشأ | trace the origin of a report |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![dubious](figures/dubious.png) | 131. dubious (adj.) | مشکوک، قابل تردید | a dubious claim |
+| ![allocate](figures/allocate.png) | 132. allocate (v.) | تخصیص دادن | allocate time to a task |
+| ![adverse](figures/adverse.png) | 133. adverse (adj.) | نامطلوب، زیان‌بار | adverse consequences |
+| ![alleviate](figures/alleviate.png) | 134. alleviate (v.) | تسکین دادن، تخفیف دادن | alleviate a burden |
+| ![deleterious](figures/deleterious.png) | 135. deleterious (adj.) | زیان‌آور | a deleterious effect |
+| ![overstate](figures/overstate.png) | 136. overstate (v.) | بزرگ‌نمایی، اغراق | overstate the benefits |
+| ![recur](figures/recur.png) | 137. recur (v.) | دوباره رخ دادن، عود کردن | the problem may recur |
+| ![compensate for](figures/compensate-for.png) | 138. compensate for (v.) | جبران کردن | compensate for a shortage |
+| ![recruit](figures/recruit.png) | 139. recruit (v.) | جذب، استخدام کردن | recruit new volunteers |
+| ![trace](figures/trace.png) | 140. trace (v.) | ردیابی کردن، یافتن منشأ | trace the origin of a report |
 
 **دام‌های نزدیک:** adverse و deleterious معنی منفی دارند؛ deleterious بیشتر به اثر زیان‌آور اشاره می‌کند. برای alleviating pain و alleviating a burden کاربرد طبیعی است؛ reduce the risk ترکیب معمول‌تر از alleviate the risk است. compensate for a loss یعنی جبران خسارت؛ compensate someone for work یعنی پرداخت جبران به فرد.
-
-**بازیابی:** تفاوت dubious و conclusive را در یک جمله با however نشان دهید. سپس برای trace، recruit و allocate ترکیب جدید بسازید.
 
 <!-- PAGE -->
 
@@ -121,20 +117,20 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۴ · سؤال‌های ۱۲۱ تا ۱۳۰ · کلید پیشنهادی -->
 <a name="p6"></a>
 
-این واژه‌ها از تحلیل پاسخ‌های پیشنهادی استخراج شده‌اند، نه از کلید رسمی زبان. neutralize در دو سؤال همین نوبت هدف قرار گرفته است.
+neutralize در دو سؤال همین نوبت آمده است.
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 121. relapse (n./v.) | بازگشت بیماری، عود کردن | a risk of relapse |
-| 122. aggressive (adj.) | تهاجمی، پرخاشگرانه | an aggressive approach |
-| 123. neutralize (v.) | خنثی یا بی‌اثر کردن | neutralize an effect |
-| 124. discern (v.) | تشخیص دادن، تمیز دادن | discern a pattern |
-| 125. promote (v.) | ترویج، ارتقا دادن | promote participation |
-| 126. consensus (n.) | توافق جمعی | reach a consensus |
-| 127. halt (v./n.) | متوقف کردن، توقف | halt a process |
-| 128. neutralize (v.) | بی‌اثر کردن | neutralize a threat |
-| 129. enhance (v.) | بهبود یا افزایش دادن | enhance access |
-| 130. conceal (v.) | پنهان کردن | conceal a mistake |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![relapse](figures/relapse.png) | 121. relapse (n./v.) | بازگشت بیماری، عود کردن | a risk of relapse |
+| ![aggressive](figures/aggressive.png) | 122. aggressive (adj.) | تهاجمی، پرخاشگرانه | an aggressive approach |
+| ![neutralize](figures/neutralize.png) | 123. neutralize (v.) | خنثی یا بی‌اثر کردن | neutralize an effect |
+| ![discern](figures/discern.png) | 124. discern (v.) | تشخیص دادن، تمیز دادن | discern a pattern |
+| ![promote](figures/promote.png) | 125. promote (v.) | ترویج، ارتقا دادن | promote participation |
+| ![consensus](figures/consensus.png) | 126. consensus (n.) | توافق جمعی | reach a consensus |
+| ![halt](figures/halt.png) | 127. halt (v./n.) | متوقف کردن، توقف | halt a process |
+| ![neutralize](figures/neutralize.png) | 128. neutralize (v.) | بی‌اثر کردن | neutralize a threat |
+| ![enhance](figures/enhance.png) | 129. enhance (v.) | بهبود یا افزایش دادن | enhance access |
+| ![conceal](figures/conceal.png) | 130. conceal (v.) | پنهان کردن | conceal a mistake |
 
 **تمایز:** discern یعنی تشخیص چیزی که واضح نیست؛ recognize اغلب شناختن یا تشخیص دادن است. halt نقطه توقف است؛ resume یعنی از سر گرفتن. conceal در مقابل disclose (افشا کردن) است. reach a consensus ترکیب طبیعیِ رسیدن به توافق است.
 
@@ -144,18 +140,18 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۴ · سؤال‌های ۱۳۱ تا ۱۴۰ · کلید پیشنهادی -->
 <a name="p7"></a>
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 131. subtle (adj.) | ظریف، نامحسوس | a subtle distinction |
-| 132. account for (v.) | تشکیل سهم از؛ تبیین | account for half the total |
-| 133. encompass (v.) | دربرگرفتن | encompass several topics |
-| 134. acknowledge (v.) | اذعان یا تصدیق کردن | acknowledge a limitation |
-| 135. realize (v.) | محقق کردن؛ پی بردن | realize a goal |
-| 136. collide with (v.) | برخورد کردن با | collide with an obstacle |
-| 137. refrain from (v.) | خودداری کردن از | refrain from interrupting |
-| 138. predispose (v.) | مستعد کردن | predispose someone to a problem |
-| 139. subside (v.) | فروکش کردن | the noise began to subside |
-| 140. manipulate (v.) | دستکاری کردن، کنترل کردن | manipulate data |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![subtle](figures/subtle.png) | 131. subtle (adj.) | ظریف، نامحسوس | a subtle distinction |
+| ![account for](figures/account-for.png) | 132. account for (v.) | تشکیل سهم از؛ تبیین | account for half the total |
+| ![encompass](figures/encompass.png) | 133. encompass (v.) | دربرگرفتن | encompass several topics |
+| ![acknowledge](figures/acknowledge.png) | 134. acknowledge (v.) | اذعان یا تصدیق کردن | acknowledge a limitation |
+| ![realize](figures/realize.png) | 135. realize (v.) | محقق کردن؛ پی بردن | realize a goal |
+| ![collide with](figures/collide-with.png) | 136. collide with (v.) | برخورد کردن با | collide with an obstacle |
+| ![refrain from](figures/refrain-from.png) | 137. refrain from (v.) | خودداری کردن از | refrain from interrupting |
+| ![predispose](figures/predispose.png) | 138. predispose (v.) | مستعد کردن | predispose someone to a problem |
+| ![subside](figures/subside.png) | 139. subside (v.) | فروکش کردن | the noise began to subside |
+| ![manipulate](figures/manipulate.png) | 140. manipulate (v.) | دستکاری کردن، کنترل کردن | manipulate data |
 
 **دو کاربرد account for:** «تشکیل دادن سهم» در Students account for most visitors؛ «توضیح دادن» در The model accounts for the difference. مفعول و بافت تعیین‌کننده‌اند.
 
@@ -167,22 +163,20 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۳ · سؤال‌های ۱۲۱ تا ۱۳۰ · کلید پیشنهادی -->
 <a name="p8"></a>
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 121. dislocated (adj.) | دررفته، از جای خارج‌شده | a dislocated joint |
-| 122. inflamed (adj.) | ملتهب | inflamed tissue |
-| 123. acclaimed (adj.) | مورد تحسین قرارگرفته | an acclaimed researcher |
-| 124. light-headed (adj.) | دارای احساس سبکی سر | feel light-headed |
-| 125. numb (adj./v.) | بی‌حس؛ بی‌حس کردن | a numb finger |
-| 126. suppress (v.) | سرکوب، مهار کردن | suppress a reaction |
-| 127. futile (adj.) | بی‌ثمر | a futile attempt |
-| 128. viable (adj.) | عملی، قابل اجرا یا بقا | a viable alternative |
-| 129. scant (adj.) | اندک، ناکافی | scant evidence |
-| 130. dwindle (v.) | به‌تدریج کم شدن | available supplies dwindled |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![dislocated](figures/dislocated.png) | 121. dislocated (adj.) | دررفته، از جای خارج‌شده | a dislocated joint |
+| ![inflamed](figures/inflamed.png) | 122. inflamed (adj.) | ملتهب | inflamed tissue |
+| ![acclaimed](figures/acclaimed.png) | 123. acclaimed (adj.) | مورد تحسین قرارگرفته | an acclaimed researcher |
+| ![light-headed](figures/light-headed.png) | 124. light-headed (adj.) | دارای احساس سبکی سر | feel light-headed |
+| ![numb](figures/numb.png) | 125. numb (adj./v.) | بی‌حس؛ بی‌حس کردن | a numb finger |
+| ![suppress](figures/suppress.png) | 126. suppress (v.) | سرکوب، مهار کردن | suppress a reaction |
+| ![futile](figures/futile.png) | 127. futile (adj.) | بی‌ثمر | a futile attempt |
+| ![viable](figures/viable.png) | 128. viable (adj.) | عملی، قابل اجرا یا بقا | a viable alternative |
+| ![scant](figures/scant.png) | 129. scant (adj.) | اندک، ناکافی | scant evidence |
+| ![dwindle](figures/dwindle.png) | 130. dwindle (v.) | به‌تدریج کم شدن | available supplies dwindled |
 
 **تمایز:** viable یعنی قابلیت موفقیت یا بقای طرح؛ feasible بیشتر امکان‌پذیری اجرا را می‌رساند؛ futile یعنی تلاش فاقد نتیجه مطلوب. scant مقدار کم را توصیف می‌کند؛ dwindling تغییر تدریجی به سوی مقدار کمتر را.
-
-واژه‌های وضعیت بدنی فقط برای فهم متن انگلیسی‌اند؛ این مثال‌ها راهنمای تشخیص یا درمان نیستند.
 
 <!-- PAGE -->
 
@@ -190,22 +184,22 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۳ · سؤال‌های ۱۳۱ تا ۱۴۰ · کلید پیشنهادی -->
 <a name="p9"></a>
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 131. humidify (v.) | مرطوب کردن | humidify the air |
-| 132. hazardous (adj.) | خطرآفرین | hazardous material |
-| 133. exacerbate (v.) | بدتر کردن، تشدید کردن | exacerbate a difficulty |
-| 134. contaminate (v.) | آلوده کردن | contaminate a sample |
-| 135. tranquilize (v.) | آرام‌بخشی کردن | a tranquilized animal |
-| 136. subsequent (adj.) | بعدی، متعاقب | subsequent analysis |
-| 137. moldy (adj.) | کپک‌زده | moldy bread |
-| 138. clotting (n.) | لخته شدن | blood clotting |
-| 139. thrive (v.) | رشد و نمو مطلوب داشتن | plants thrive in sunlight |
-| 140. continuum (n.) | پیوستار | a continuum of abilities |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![humidify](figures/humidify.png) | 131. humidify (v.) | مرطوب کردن | humidify the air |
+| ![hazardous](figures/hazardous.png) | 132. hazardous (adj.) | خطرآفرین | hazardous material |
+| ![exacerbate](figures/exacerbate.png) | 133. exacerbate (v.) | بدتر کردن، تشدید کردن | exacerbate a difficulty |
+| ![contaminate](figures/contaminate.png) | 134. contaminate (v.) | آلوده کردن | contaminate a sample |
+| ![tranquilize](figures/tranquilize.png) | 135. tranquilize (v.) | آرام‌بخشی کردن | a tranquilized animal |
+| ![subsequent](figures/subsequent.png) | 136. subsequent (adj.) | بعدی، متعاقب | subsequent analysis |
+| ![moldy](figures/moldy.png) | 137. moldy (adj.) | کپک‌زده | moldy bread |
+| ![clotting](figures/clotting.png) | 138. clotting (n.) | لخته شدن | blood clotting |
+| ![thrive](figures/thrive.png) | 139. thrive (v.) | رشد و نمو مطلوب داشتن | plants thrive in sunlight |
+| ![continuum](figures/continuum.png) | 140. continuum (n.) | پیوستار | a continuum of abilities |
 
-**قطب معنایی:** exacerbate و aggravate یعنی تشدید؛ alleviate، mitigate و attenuate یعنی تخفیف یا کاهش. previous / prior در برابر subsequent قرار می‌گیرند. continuum یعنی تغییر پیوسته، نه الزاماً تقسیم دوگانه.
+**تضاد:** exacerbate / aggravate (تشدید) در برابر alleviate / mitigate / attenuate (کاهش). subsequent در برابر previous / prior. continuum یعنی تغییر پیوسته.
 
-**یادگیری خانواده واژه:** contamination (اسم)، contaminated (صفت)؛ hazard (اسم)، hazardous (صفت)؛ subsequent (صفت)، subsequently (قید).
+**خانواده واژه:** contamination / contaminated؛ hazard / hazardous؛ subsequent / subsequently.
 
 <!-- PAGE -->
 
@@ -213,20 +207,18 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۰ · سؤال‌های ۱۴۱ تا ۱۵۰ · کلید پیشنهادی -->
 <a name="p10"></a>
 
-توجه: در دفترچه ۱۴۰۰ ترتیب بخش‌ها برعکس سه نوبت جدیدتر است؛ بخش واژگان از ۱۴۱ آغاز می‌شود.
-
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 141. reject (v.) | رد کردن | reject a proposal |
-| 142. cease (v.) | متوقف شدن یا کردن | cease operations |
-| 143. dilatation (n.) | گشادشدن، اتساع | dilatation of a vessel |
-| 144. suppress (v.) | سرکوب، مهار | suppress a response |
-| 145. sustain (v.) | حفظ و تداوم دادن | sustain interest |
-| 146. reluctant (adj.) | بی‌میل، مردد | reluctant to respond |
-| 147. manifestation (n.) | نمود، ظهور | manifestation of a condition |
-| 148. encompass (v.) | شامل شدن، دربرگرفتن | encompass a broad range |
-| 149. current (adj.) | جاری، کنونی | current practice |
-| 150. perform (v.) | انجام دادن، اجرا کردن | perform a task |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![reject](figures/reject.png) | 141. reject (v.) | رد کردن | reject a proposal |
+| ![cease](figures/cease.png) | 142. cease (v.) | متوقف شدن یا کردن | cease operations |
+| ![dilatation](figures/dilatation.png) | 143. dilatation (n.) | گشادشدن، اتساع | dilatation of a vessel |
+| ![suppress](figures/suppress.png) | 144. suppress (v.) | سرکوب، مهار | suppress a response |
+| ![sustain](figures/sustain.png) | 145. sustain (v.) | حفظ و تداوم دادن | sustain interest |
+| ![reluctant](figures/reluctant.png) | 146. reluctant (adj.) | بی‌میل، مردد | reluctant to respond |
+| ![manifestation](figures/manifestation.png) | 147. manifestation (n.) | نمود، ظهور | manifestation of a condition |
+| ![encompass](figures/encompass.png) | 148. encompass (v.) | شامل شدن، دربرگرفتن | encompass a broad range |
+| ![current](figures/current.png) | 149. current (adj.) | جاری، کنونی | current practice |
+| ![perform](figures/perform.png) | 150. perform (v.) | انجام دادن، اجرا کردن | perform a task |
 
 **تفاوت:** cease / halt در مقابل sustain قرار می‌گیرند. reluctant to + شکل پایه فعل؛ reject a proposal بدون حرف اضافه. manifestation به ظهور و نمود چیزی اشاره دارد؛ termination و cessation پایان را می‌رسانند.
 
@@ -236,22 +228,20 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META vocab | ۱۴۰۰ · سؤال‌های ۱۵۱ تا ۱۶۰ · کلید پیشنهادی -->
 <a name="p11"></a>
 
-| واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
-|---|---|---|
-| 151. attenuate (v.) | تضعیف، کاهش شدت | attenuate a signal |
-| 152. intervention (n.) | مداخله | an educational intervention |
-| 153. elucidate (v.) | روشن و تبیین کردن | elucidate a concept |
-| 154. potent (adj.) | نیرومند، دارای اثر قوی | a potent influence |
-| 155. disrupt (v.) | مختل کردن، بر هم زدن | disrupt a lesson |
-| 156. infected with (adj.) | مبتلا یا آلوده به | infected with a virus |
-| 157. put on (phr. v.) | اضافه کردن در ترکیب وزن؛ پوشیدن | put on weight / put on a coat |
-| 158. alleviate (v.) | تخفیف دادن، تسکین | alleviate concerns |
-| 159. accused of (v.) | متهم شدن به | accused of cheating |
-| 160. transmissible (adj.) | انتقال‌پذیر | a transmissible infection |
+| تصویر | واژه / شماره | معنی در بافت آزمون | ترکیب و نمونه |
+|---|---|---|---|
+| ![attenuate](figures/attenuate.png) | 151. attenuate (v.) | تضعیف، کاهش شدت | attenuate a signal |
+| ![intervention](figures/intervention.png) | 152. intervention (n.) | مداخله | an educational intervention |
+| ![elucidate](figures/elucidate.png) | 153. elucidate (v.) | روشن و تبیین کردن | elucidate a concept |
+| ![potent](figures/potent.png) | 154. potent (adj.) | نیرومند، دارای اثر قوی | a potent influence |
+| ![disrupt](figures/disrupt.png) | 155. disrupt (v.) | مختل کردن، بر هم زدن | disrupt a lesson |
+| ![infected with](figures/infected-with.png) | 156. infected with (adj.) | مبتلا یا آلوده به | infected with a virus |
+| ![put on](figures/put-on.png) | 157. put on (phr. v.) | اضافه کردن در ترکیب وزن؛ پوشیدن | put on weight / put on a coat |
+| ![alleviate](figures/alleviate.png) | 158. alleviate (v.) | تخفیف دادن، تسکین | alleviate concerns |
+| ![accused of](figures/accused-of.png) | 159. accused of (v.) | متهم شدن به | accused of cheating |
+| ![transmissible](figures/transmissible.png) | 160. transmissible (adj.) | انتقال‌پذیر | a transmissible infection |
 
 **تمایز:** attenuate شدت را می‌کاهد؛ disrupt فرایند را مختل می‌کند؛ elucidate چیزی را قابل فهم‌تر می‌کند. potent به قدرت اثر، نه الزاماً مقدار یا حجم اشاره دارد.
-
-تکرارهای واقعی این مجموعه محدودند: suppress، encompass و alleviate در چند نوبت ظاهر شده‌اند؛ neutralize در دو سؤال ۱۴۰۴ آمده است. این مشاهده فقط مربوط به پاسخ‌های همین بانک است و پیش‌بینی تکرار در آینده نیست.
 
 <!-- PAGE -->
 
@@ -259,22 +249,22 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 <!-- META skills | فصل ۲: ساخت واژه و کاربرد -->
 <a name="p12"></a>
 
-واژه را در خانواده‌اش یاد بگیرید. شکلِ مناسب را با ساختار جمله انتخاب کنید، نه صرفاً ترجمه فارسی. مثال‌های زیر تکمیلی‌اند و الزاماً پاسخ آزمون‌های گذشته نبوده‌اند.
+خانواده واژه‌های تکمیلی: شکل دستوری مناسب تابع ساختار جمله است.
 
-| فعل یا ریشه | اسم | صفت / قید |
-|---|---|---|
-| assess | assessment | assessable |
-| evaluate | evaluation | evaluative |
-| infer | inference | inferential |
-| conclude | conclusion | conclusive / inconclusive |
-| allocate | allocation | allocated |
-| contribute | contribution | contributory |
-| prevent | prevention | preventive |
-| rely | reliability | reliable / reliably |
-| validate | validity / validation | valid / validated |
-| vary | variation / variability | variable / varied |
-| intervene | intervention | interventional |
-| interpret | interpretation | interpretive |
+| تصویر | فعل یا ریشه | اسم | صفت / قید |
+|---|---|---|---|
+| ![assess](figures/assess.png) | assess | assessment | assessable |
+| ![evaluate](figures/evaluate.png) | evaluate | evaluation | evaluative |
+| ![infer](figures/infer.png) | infer | inference | inferential |
+| ![conclude](figures/conclusive.png) | conclude | conclusion | conclusive / inconclusive |
+| ![allocate](figures/allocate.png) | allocate | allocation | allocated |
+| ![contribute](figures/contribute-to.png) | contribute | contribution | contributory |
+| ![prevent](figures/preventive.png) | prevent | prevention | preventive |
+| ![rely](figures/rely.png) | rely | reliability | reliable / reliably |
+| ![validate](figures/validate.png) | validate | validity / validation | valid / validated |
+| ![vary](figures/vary.png) | vary | variation / variability | variable / varied |
+| ![intervene](figures/intervention.png) | intervene | intervention | interventional |
+| ![interpret](figures/interpret.png) | interpret | interpretation | interpretive |
 
 **نمونه:** The ____ of the results requires caution. بعد از the و قبل از of، اسم مناسب است: interpretation. در The researchers ____ their results carefully، فعل interpret مناسب است.
 
@@ -284,8 +274,6 @@ A. exaggerate    B. resemble    C. precede    D. recruit
 | conduct a study / obtain consent | انجام پژوهش / کسب رضایت |
 | assess performance / provide feedback | سنجش عملکرد / ارائه بازخورد |
 | acknowledge limitations / rely on evidence | پذیرش محدودیت‌ها / اتکا به شواهد |
-
-نکته: در انگلیسی علمی، لغت همراه با ترکیب و مثال از حفظ ترجمه منفرد کاربردی‌تر است.
 
 <!-- PAGE -->
 
@@ -312,15 +300,15 @@ Although the trainees who completed the optional module reported greater confide
 
 **درجه قطعیت:** may و might احتمال؛ tend to گرایش؛ suggests نشانۀ محتاطانه؛ demonstrates ادعای قوی‌تر؛ proves ادعای اثبات. در تست استنباط به همان سطح قطعیت متن پایبند بمانید.
 
-**فعالیت:** جمله بالا را در یک عبارت کوتاه انگلیسی خلاصه کنید: “Participants reported greater confidence, but practical scores did not clearly differ.” این خلاصه باید تفاوت بین گزارش فردی و نمره عملی را حفظ کند.
+**خلاصه نمونه:** “Participants reported greater confidence, but practical scores did not clearly differ.”
 
 <!-- PAGE -->
 
-# روش حل درک مطلب در ۶ گام
+# انواع سؤال درک مطلب و دام‌ها
 <!-- META skills | فصل ۳: خواندن و استدلال -->
 <a name="p14"></a>
 
-در آزمون‌های بررسی‌شده چهار متن، هر کدام پنج سؤال، بخش ۲۰ سؤالی درک مطلب را تشکیل می‌دهند. ترتیب متن و پرسش را با توجه به عادت خود تنظیم کنید.
+در چهار نوبت بررسی‌شده، هر آزمون ۴ متن و ۲۰ سؤال درک مطلب داشت.
 
 | نوع سؤال | راهبرد و دام |
 |---|---|
@@ -333,9 +321,7 @@ Although the trainees who completed the optional module reported greater confide
 | EXCEPT / NOT | سه مورد تأییدشده را حذف کنید |
 | Function / example | نقش عبارت در استدلال |
 
-**مراحل اجرا:** ۱) نگاه سریع به سؤال‌ها و شناسایی نوع. ۲) خواندن جمله آغاز و پایان هر بند برای تعیین موضوع. ۳) جست‌وجوی کلیدواژه و معادل آن، نه فقط واژه عیناً یکسان. ۴) خواندن جمله قبل و بعد شاهد. ۵) حذف گزینه متناقض، بیش از حد کلی، بیش از حد قطعی یا خارج متن. ۶) انتخاب گزینه با نزدیک‌ترین شاهد.
-
-**مدیریت زمان:** زمان‌بندی را با تمرین واقعی تنظیم کنید؛ اگر چند بار یک سؤال را بدون پیشرفت می‌خوانید، علامت بزنید و برگردید. زمان بخش زبان در دفترچه ۱۴۰۶ را در روز آزمون از دستور رسمی بررسی کنید.
+**ملاک پاسخ:** گزینه باید با شاهد متن، بافت جمله و درجه قطعیت ادعای نویسنده سازگار باشد؛ نه صرفاً کلیدواژه‌ای مشابه.
 
 **هشدار:** اگر متن درباره موضوع پزشکی است، دانسته تخصصی خارج از متن را جایگزین دلیل داخل متن نکنید.
 
@@ -482,8 +468,6 @@ A. acknowledged     B. concealed     C. ceased     D. manipulated
 | ۹ | B — impair | excessive noise و even when؛ اثر نامطلوب بر تمرکز. enhance و sustain جهت مثبت دارند. |
 | ۱۰ | C — recur | resolved سپس later؛ مشکل برگشته است. subside، halt و cease کاهش یا توقف می‌رسانند. |
 
-**مرور خطا:** در سؤال ۲ نوع ادعا مهم است؛ در ۵ و ۷ ترکیب فعلی؛ در ۳، ۶، ۹ و ۱۰ جهت معنایی. اگر پاسخ را از حفظ انتخاب کردید اما دلیل نمی‌دانید، آن را «نیازمند مرور» ثبت کنید.
-
 <!-- PAGE -->
 
 # پاسخ تشریحی واژگان | ۱۱ تا ۲۰
@@ -502,8 +486,6 @@ A. acknowledged     B. concealed     C. ceased     D. manipulated
 | ۱۸ | C — trace | origin؛ ردیابی منشأ خطا. recruit جذب نیرو و suppress مهار است. |
 | ۱۹ | B — overstate | misleading و limitations؛ بزرگ‌نمایی مزایا گمراه‌کننده است. |
 | ۲۰ | A — acknowledged | openly و might not apply؛ پذیرش صریح محدودیت. concealed یعنی پنهان کرد. |
-
-**ارزیابی تمرینی:** از ۲۰ پاسخ، درست / غلط / بی‌پاسخ را جدا ثبت کنید. این نمره فقط برای تمرین است. برای واژگان غلط، یک جمله تازه بسازید و با فاصله مرور کنید؛ حفظ شماره گزینه راه بهبود واژگان نیست.
 
 <!-- PAGE -->
 
@@ -660,8 +642,6 @@ A. Why All Reminder Services Fail  B. Matching a Tool to the Problems It Can Sol
 | ۲۹ | D — واژه در متن | asynchronously یعنی بدون الزام حضور هم‌زمان. A متضاد آن است. |
 | ۳۰ | B — لحن | مشکلات کمتر شده اما همه برطرف نشده‌اند؛ مثبت همراه با احتیاط، نه پذیرش بی‌قیدوشرط. |
 
-**نکته مرور:** سؤال‌های ایده اصلی را پس از فهم کل متن ارزیابی کنید. در EXCEPT حتماً کلمه NOT را مشخص کنید؛ و در استنباط، گزینه را با شواهد و درجه قطعیت متن بسنجید.
-
 <!-- PAGE -->
 
 # پاسخ تشریحی درک مطلب | متن ۳ و ۴
@@ -681,11 +661,9 @@ A. Why All Reminder Services Fail  B. Matching a Tool to the Problems It Can Sol
 | ۳۹ | A — معنی در متن | intended function کارکرد موردنظر از زمان طراحی است، نه هزینه یا خطا. |
 | ۴۰ | B — عنوان | جمله پایانی بر تناسب کارکرد ابزار و شرایط استفاده تأکید دارد. A تعمیم افراطی است. |
 
-**پایان تمرین:** برای هر متن، یک جمله انگلیسی از ایده اصلی و ۳ واژه جدید ثبت کنید. پاسخ‌های اشتباه را با دلیل بازبینی کنید و پس از ۳ تا ۷ روز بدون دیدن کلید مجدداً حل کنید.
-
 <!-- PAGE -->
 
-# منابع و مسیر ادامه مطالعه
+# منابع
 <!-- META refs | منابع عمومی و آزمون‌های سنوات -->
 <a name="p26"></a>
 
@@ -711,4 +689,4 @@ A. Why All Reminder Services Fail  B. Matching a Tool to the Problems It Can Sol
 
 [MedlinePlus – Health Topics](https://medlineplus.gov/healthtopics.html)؛ برای خواندن متن‌های سلامت، نه دریافت راهنمای درمان.
 
-**دامنه تألیف:** جدول واژگان، واژه‌های هدفِ ۸۰ سؤال واژگان آرشیو را پوشش می‌دهد؛ نمونه‌ها و آزمون‌های تمرینی این کتابچه تألیفی‌اند. هیچ متن آزمون سنوات یا متن منابع تجاری عیناً بازنشر نشده است. میزان دشواری تمرین‌ها تقریبی است و آزمون استانداردشده نیست.
+**دامنه تألیف:** ۸۰ جایگاه واژگان سنوات و ۱۲ خانواده تکمیلی؛ تصویرها، نمونه‌ها و تمرین‌ها تألیفی‌اند. صورت کامل سؤالات سنوات بازنشر نشده است.

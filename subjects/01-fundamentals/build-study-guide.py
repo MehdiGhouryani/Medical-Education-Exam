@@ -33,7 +33,7 @@ pages=src.read_text(encoding='utf-8').strip().split('<!-- PAGE -->')
 W,H=595.28,841.89
 L,R=48,W-48
 INK='#1c2936'; TEAL='#0c4e59'; MUTED='#46636b'; PALE='#e2eeed'; RULE='#bfd3d3'
-labels={'f1':'۱ | یادگیری و انگیزش','f2':'۲ | حرفه‌مندی و شایستگی','f3':'۳ | برنامه درسی','f4':'۴ | طراحی آموزشی و تدریس','f5':'۵ | سنجش و ارزشیابی','intro':'راهنمای مطالعه','toc':'فهرست','refs':'منابع','review':'آزمون ترکیبی'}
+labels={'f1':'۱ | یادگیری و انگیزش','f2':'۲ | حرفه‌مندی و شایستگی','f3':'۳ | برنامه درسی','f4':'۴ | طراحی آموزشی و تدریس','f5':'۵ | سنجش و ارزشیابی','intro':'فهرست','toc':'فهرست','refs':'منابع','review':'آزمون ترکیبی'}
 fa=lambda x:str(x).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹'))
 surface=cairo.PDFSurface(str(out),W,H)
 surface.set_metadata(cairo.PDF_METADATA_TITLE,'مبانی آموزش پزشکی — مطالعه کنکور ۱۴۰۶')
@@ -158,8 +158,8 @@ for i,page in enumerate(pages,1):
         paragraph('Medical Education Exam · Study Guide',L,762,R-L,10,col=MUTED,ltr=True)
     else:
         rect(0,0,W,H,'#ffffff')
-        paragraph('مبانی آموزش پزشکی · ۱۴۰۶',R-265,23,265,9,col=MUTED,gap=0)
-        paragraph(labels[tag],L,23,210,9,col=MUTED,gap=0)
+        paragraph('مبانی آموزش پزشکی · ۱۴۰۶',R-285,23,285,8.5,col=MUTED,gap=0)
+        paragraph(labels[tag],L,23,200,8.5,col=MUTED,gap=0)
         line(L,44,R,44)
         title_layout=layout(title,R-L,19,True)
         draw(title_layout,L,54,TEAL)

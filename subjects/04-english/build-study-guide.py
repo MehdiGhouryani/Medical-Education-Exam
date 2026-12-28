@@ -33,7 +33,7 @@ pages=src.read_text(encoding='utf-8').strip().split('<!-- PAGE -->')
 W,H=595.28,841.89
 L,R=48,W-48
 INK='#1c2936'; TEAL='#0c4e59'; MUTED='#46636b'; PALE='#e2eeed'; RULE='#bfd3d3'
-labels={'intro':'راهنمای مطالعه','vocab':'واژگان سنوات','skills':'مهارت زبان','practice':'آزمون تألیفی','answers':'پاسخ تشریحی','refs':'منابع'}
+labels={'intro':'فهرست','vocab':'واژگان سنوات','skills':'مهارت زبان','practice':'آزمون تألیفی','answers':'پاسخ تشریحی','refs':'منابع'}
 fa=lambda x:str(x).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹'))
 surface=cairo.PDFSurface(str(out),W,H)
 surface.set_metadata(cairo.PDF_METADATA_TITLE,'زبان عمومی انگلیسی — مطالعه کنکور ۱۴۰۶')
@@ -91,9 +91,42 @@ def paragraph(s,x,y,w,size=11.2,bold=False,col=INK,ltr=False,gap=5):
     draw(lay,x,y,col)
     if attr: cr.tag_end(cairo.TAG_LINK)
     return y+h+gap
+# Visual vocabulary tables: right-to-left columns, dedicated illustration and stable row sizing.
+_figure_cache={}
+def visual_table(rows,y,size):
+    family=rows[0][1]=='فعل یا ریشه'
+    total=R-L
+    widths=[50,133,152,total-50-133-152] if family else [84,136,127,total-84-136-127]
+    for i,r in enumerate(rows):
+        if len(r)!=4: raise ValueError(f"Bad vocabulary row: {r}")
+        if i==0:
+            lays=[layout(c,w-10,size-.6,True,ltr=is_english(c)) for c,w in zip(r,widths)]
+            rh=max(height(x) for x in lays)+9
+            rect(L,y,total,rh,PALE)
+            x=R
+            for la,w in zip(lays,widths):
+                x-=w;draw(la,x+5,y+4,TEAL)
+            line(L,y+rh,R,y+rh);y+=rh;continue
+        m=re.fullmatch(r'!\[([^\]]+)\]\((figures/[^)]+\.png)\)',r[0])
+        if not m:raise ValueError(f"Missing image for {r[1]}")
+        name=m[2]
+        if name not in _figure_cache:
+            _figure_cache[name]=cairo.ImageSurface.create_from_png(str(src.parent/name))
+        im=_figure_cache[name];iw=widths[0]-10;ih=iw*im.get_height()/im.get_width()
+        lays=[layout(c,w-10,size-.45,bold=(j==0),ltr=is_english(c)) for j,(c,w) in enumerate(zip(r[1:],widths[1:]))]
+        rh=max(ih,max(height(la) for la in lays))+(4 if family else 6)
+        rect(L,y,total,rh,'#f5f8f8' if i%2==0 else '#ffffff')
+        x=R-widths[0]+5;iy=y+(rh-ih)/2
+        cr.save();cr.translate(x,iy);cr.scale(iw/im.get_width(),ih/im.get_height());cr.set_source_surface(im,0,0);cr.paint();cr.restore()
+        x=R-widths[0]
+        for la,w in zip(lays,widths[1:]):
+            x-=w;draw(la,x+5,y+(rh-height(la))/2,INK)
+        line(L,y+rh,R,y+rh);y+=rh
+    return y+8
 def table(block,y,size):
     rows=[[c.strip() for c in r.strip().strip('|').split('|')] for r in block.splitlines() if r.strip()]
     rows=[r for r in rows if not all(re.fullmatch(r'[:\- ]+',c) for c in r)]
+    if rows[0][0]=='تصویر':return visual_table(rows,y,size)
     n=len(rows[0]); total=R-L
     weights=[max(12,min(65,max(len(link_re.sub(r'\1',r[j])) for r in rows if j<len(r)))) for j in range(n)]
     if n==2: weights=[min(40,weights[0]),max(30,weights[1])]

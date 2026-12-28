@@ -33,7 +33,7 @@ pages=src.read_text(encoding='utf-8').strip().split('<!-- PAGE -->')
 W,H=595.28,841.89
 L,R=48,W-48
 INK='#1c2936'; TEAL='#0c4e59'; MUTED='#46636b'; PALE='#e2eeed'; RULE='#bfd3d3'
-labels={'t1':'۱ | مبانی و سیستم‌ها','t2':'۲ | ابزار و محیط','t3':'۳ | ادغام و پذیرش','t4':'۴ | شبیه‌سازی و تعامل','t5':'۵ | نظریه و طراحی','t6':'۶ | نیازسنجی و ارزشیابی','intro':'راهنمای مطالعه','toc':'فهرست','refs':'منابع'}
+labels={'t1':'۱ | مبانی و سیستم‌ها','t2':'۲ | ابزار و محیط','t3':'۳ | ادغام و پذیرش','t4':'۴ | شبیه‌سازی و تعامل','t5':'۵ | نظریه و طراحی','t6':'۶ | نیازسنجی و ارزشیابی','intro':'فهرست','toc':'فهرست','refs':'منابع'}
 fa=lambda x:str(x).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹'))
 surface=cairo.PDFSurface(str(out),W,H)
 surface.set_metadata(cairo.PDF_METADATA_TITLE,'مبانی تکنولوژی آموزشی — مطالعه کنکور ۱۴۰۶')
