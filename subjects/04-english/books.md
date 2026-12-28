@@ -1,6 +1,6 @@
 # زبان عمومی انگلیسی — کتاب‌ها و منابع اصلی مطالعه
 
-[فهرست اصلی](../../README.md) · [سؤال‌ها](questions.md) · [پاسخ تشریحی](answers.md) · [درسنامه](lesson.md) · [کتاب‌ها و منابع](books.md)
+[فهرست اصلی](../../README.md) · [سؤال‌ها](questions.md) · [پاسخ تشریحی](answers.md) · [درسنامه](lesson.md) · [کتاب‌ها و منابع](books.md) · [کتابچه PDF ۲۶ صفحه](study-guide-1406.pdf)
 
 > فهرست کتابی زیر از [آخرین فهرست رسمی قابل تأیید، برای آزمون ۱۴۰۵](<https://sanapezeshki.com/download-manabe/manabe-arshad/manabe-arshad-1405.pdf#page=54>) منتقل شده است. فهرست اختصاصی ۱۴۰۶ هنوز تأیید نشده؛ ضرایب طبق [دفترچه ثبت‌نام ۱۴۰۶](<https://mastertest.ir/wp-content/uploads/Daftarche-Sabtenam-Arshad-MasterTest-1406.pdf#page=79>) است. [فهرست جامع](../../resources/1406.md).
 

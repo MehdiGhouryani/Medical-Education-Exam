@@ -9,14 +9,16 @@
 | [مبانی آموزش پزشکی](subjects/01-fundamentals/) | ۶ | [کتاب‌ها](subjects/01-fundamentals/books.md) | [کتابچه PDF، ۵۴ صفحه](subjects/01-fundamentals/study-guide-1406.pdf) · [درسنامه](subjects/01-fundamentals/lesson.md) | [۱۴۴ سؤال](subjects/01-fundamentals/questions.md) | [پاسخ‌ها](subjects/01-fundamentals/answers.md) |
 | [مدیریت آموزشی و روش تحقیق](subjects/02-research-management/) | ۳ | [کتاب‌ها](subjects/02-research-management/books.md) | [کتابچه PDF، ۶۰ صفحه](subjects/02-research-management/study-guide-1406.pdf) · [درسنامه](subjects/02-research-management/lesson.md) | [۱۷۸ سؤال](subjects/02-research-management/questions.md) | [پاسخ‌ها](subjects/02-research-management/answers.md) |
 | [مبانی تکنولوژی آموزشی](subjects/03-educational-technology/) | ۲ | [کتاب‌ها](subjects/03-educational-technology/books.md) | [کتابچه PDF، ۶۰ صفحه](subjects/03-educational-technology/study-guide-1406.pdf) · [درسنامه](subjects/03-educational-technology/lesson.md) | [۱۳۴ سؤال](subjects/03-educational-technology/questions.md) | [پاسخ‌ها](subjects/03-educational-technology/answers.md) |
-| [زبان عمومی انگلیسی](subjects/04-english/) | ۳ | [کتاب‌ها](subjects/04-english/books.md) | [درسنامه](subjects/04-english/lesson.md) | [۱۶۰ سؤال](subjects/04-english/questions.md) | [پاسخ‌ها](subjects/04-english/answers.md) |
+| [زبان عمومی انگلیسی](subjects/04-english/) | ۳ | [کتاب‌ها](subjects/04-english/books.md) | [کتابچه PDF، ۲۶ صفحه](subjects/04-english/study-guide-1406.pdf) · [درسنامه](subjects/04-english/lesson.md) | [۱۶۰ سؤال](subjects/04-english/questions.md) | [پاسخ‌ها](subjects/04-english/answers.md) |
 
 ## کتابچه‌های اصلی آمادگی ۱۴۰۶
 
 - **مبانی آموزش پزشکی، نسخه ۱.۰:** [PDF مطالعه (۵۴ صفحه)](subjects/01-fundamentals/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/01-fundamentals/study-guide-1406.md). پنج فصل، ۳۰ تمرین تألیفی و مسیر مراجعه به ۱۴۴ سؤال بانک. این نسخه بر پایه منابع رسمی ۱۴۰۵ و منابع علمی مکمل است؛ پس از تأیید منابع ۱۴۰۶ بازبینی می‌شود.
 - **مدیریت آموزشی و روش تحقیق، نسخه ۱.۰:** [PDF مطالعه (۶۰ صفحه)](subjects/02-research-management/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/02-research-management/study-guide-1406.md). شش فصل، ۳۶ تمرین تألیفی و مسیر مراجعه به ۱۷۸ سؤال بانک؛ مثال‌های آماری، طرح پژوهش، روش کیفی و مدل‌های مدیریت.
 - **مبانی تکنولوژی آموزشی، نسخه ۱.۰:** [PDF مطالعه (۶۰ صفحه)](subjects/03-educational-technology/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/03-educational-technology/study-guide-1406.md). شش فصل با ۳۶ تمرین تحلیلی و مسیر مراجعه به ۱۳۴ سؤال بانک؛ مدل‌های ادغام، طراحی، یادگیری چندرسانه‌ای و ارزشیابی.
-- کتابچه زبان انگلیسی در مرحله بعدی؛ هدف کیفیت محتوا و پوشش مفهومی، نه افزایش مصنوعی تعداد صفحه‌ها.
+- **زبان عمومی انگلیسی، نسخه ۱.۰:** [PDF مطالعه (۲۶ صفحه)](subjects/04-english/study-guide-1406.pdf) · [متن Markdown قابل ویرایش](subjects/04-english/study-guide-1406.md). واژه‌های هدف ۸۰ جایگاه واژگان سنوات، روش درک مطلب، ۲۰ تست واژگان و چهار متن با ۲۰ تست و پاسخ تشریحی؛ تمرین‌های جدید تألیفی‌اند.
+
+**مجموع چهار کتابچه: ۲۰۰ صفحه و ۱۴۲ تمرین تألیفی با پاسخ.**
 
 ## روش مطالعه
 
@@ -41,7 +43,7 @@
 | ۱۴۰۱ | [صفحه دریافت و ۱۲۰ پاسخ رسمی](exams/1401.md) | دفترچه در دسترس بررسی نیست |
 | ۱۴۰۰ | [دفترچه و ۱۲۰ پاسخ رسمی](exams/1400.md) | [۱۶۰ سؤال؛ زبان پیشنهادی](exams/1400-explanations.md) |
 
-پوشش: ۷۶۰ پاسخ کلید نهایی، ۱۲۰ پاسخ زبان پیشنهادی، ۶۴۰ توضیح تشریحی در آرشیو. از این توضیح‌ها ۶۱۶ سؤال در چهار پوشه درسی قرار گرفته‌اند و ۲۴ سؤال کامپیوتر مستقلِ قدیمی ۱۴۰۰ فقط در آرشیو سالانه‌اند. ۲۳۶ سؤال تمرینی تألیفی (۵۴ تمرین درسنامه‌ها، ۳۰ تمرین کتابچه مبانی، ۳۶ تمرین کتابچه مدیریت و روش تحقیق، ۳۶ تمرین کتابچه تکنولوژی آموزشی و ۸۰ آزمون آزمایشی) جدا از بانک سنوات‌اند.
+پوشش: ۷۶۰ پاسخ کلید نهایی، ۱۲۰ پاسخ زبان پیشنهادی، ۶۴۰ توضیح تشریحی در آرشیو. از این توضیح‌ها ۶۱۶ سؤال در چهار پوشه درسی قرار گرفته‌اند و ۲۴ سؤال کامپیوتر مستقلِ قدیمی ۱۴۰۰ فقط در آرشیو سالانه‌اند. ۲۷۶ سؤال تمرینی تألیفی (۵۴ تمرین درسنامه‌ها، ۳۰ تمرین کتابچه مبانی، ۳۶ تمرین کتابچه مدیریت و روش تحقیق، ۳۶ تمرین کتابچه تکنولوژی آموزشی، ۴۰ تمرین کتابچه زبان و ۸۰ آزمون آزمایشی) جدا از بانک سنوات‌اند.
 
 **محدودیت منابع:** فهرست کتابی ۱۴۰۶ هنوز تأیید نشده؛ منابع رسمی ۱۴۰۵ مبنای موقت هستند. برای کتاب‌ها لینک مستقیم PDF آزاد در صورت دسترسی و لینک تهیه مجاز در سایر موارد ارائه شده است. صورت کامل سؤال‌ها به دلیل نبود مجوز بازنشرِ تأییدشده در Markdown تکرار نشده؛ هر شماره به صفحه دفترچه اصلی پیوند دارد. ۱۴۰۱ و ۱۴۰۲ تا زمان دسترسی به دفترچه، تفکیک حدسی ندارند.
 
