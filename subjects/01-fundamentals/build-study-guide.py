@@ -33,7 +33,7 @@ pages=src.read_text(encoding='utf-8').strip().split('<!-- PAGE -->')
 W,H=595.28,841.89
 L,R=48,W-48
 INK='#1c2936'; TEAL='#0c4e59'; MUTED='#46636b'; PALE='#e2eeed'; RULE='#bfd3d3'
-labels={'f1':'۱ | یادگیری و انگیزش','f2':'۲ | حرفه‌مندی و شایستگی','f3':'۳ | برنامه درسی','f4':'۴ | طراحی آموزشی و تدریس','f5':'۵ | سنجش و ارزشیابی','intro':'راهنمای مطالعه','toc':'فهرست','refs':'منابع'}
+labels={'f1':'۱ | یادگیری و انگیزش','f2':'۲ | حرفه‌مندی و شایستگی','f3':'۳ | برنامه درسی','f4':'۴ | طراحی آموزشی و تدریس','f5':'۵ | سنجش و ارزشیابی','intro':'راهنمای مطالعه','toc':'فهرست','refs':'منابع','review':'آزمون ترکیبی'}
 fa=lambda x:str(x).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹'))
 surface=cairo.PDFSurface(str(out),W,H)
 surface.set_metadata(cairo.PDF_METADATA_TITLE,'مبانی آموزش پزشکی — مطالعه کنکور ۱۴۰۶')
@@ -119,7 +119,14 @@ def content(body,y,size):
     blocks=re.split(r'\n\s*\n',body.strip())
     for block in blocks:
         if not block.strip():continue
-        if block.lstrip().startswith('|'): y=table(block,y,size)
+        image=re.fullmatch(r'!\[([^\]]+)\]\((figures/[^)]+\.png)\)',block.strip())
+        if image:
+            im=cairo.ImageSurface.create_from_png(str(src.parent/image.group(2)))
+            width=R-L; h=width*im.get_height()/im.get_width()
+            cr.save();cr.translate(L,y);cr.scale(width/im.get_width(),h/im.get_height())
+            cr.set_source_surface(im,0,0);cr.paint();cr.restore()
+            y+=h+8
+        elif block.lstrip().startswith('|'): y=table(block,y,size)
         elif block.startswith('<div class="formula"'):
             val=re.sub(r'<[^>]+>','',block)
             lay=layout(val,R-L-24,size+1,ltr=True)
@@ -160,7 +167,7 @@ for i,page in enumerate(pages,1):
         start=y
         # Probe layout in a recording surface before writing to real PDF.
         real=cr
-        probe_sizes=[13.0,12.7,12.4,12.1,11.8,11.5]
+        probe_sizes=[13.0,12.7,12.4,12.1,11.8,11.5,11.2,10.9,10.6]
         for size in probe_sizes:
             rec=cairo.RecordingSurface(cairo.CONTENT_COLOR_ALPHA,None)
             cr=cairo.Context(rec)
